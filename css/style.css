@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Sriracha&display=swap');
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+html, body {
+    min-height: 100vh;
+}
+header {
+    background-color: black;
+    color: white;
+    min-height: 180px;
+}
+header h1 {
+    font-weight: bolder;
+    font-family: "Passion One" , sans-serif;
+    font-size: 4.6em;
+    text-align: center;
+    padding-top: 25px;
+    font-variant: small-caps;
+}
+a , header p{
+    text-decoration: none;
+    color: white;
+    text-align: center;
+    font-size: 20px;
+    margin-top: 10px;
+}
+a {
+    font-weight: bold;
+
+}
+a:hover {
+    text-decoration: underline;
+}
+
+
+
+main section {
+    padding: 7vh;
+    font-size: 2em;
+    line-height: 1.7em;
+    font-family: "Sriracha", cursive;
+}
+main p {
+    margin-bottom: 30px;
+}
+main .normal {
+    background-color: white;
+    color: black;
+}
+main .imagem {
+    background-color: rgb(89, 89, 89);
+    color: white;
+    box-shadow: inset 3px 6px 8px rgba(0, 0, 0, 0.585);
+    background-position: right center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+
+}
+.imagem p {
+    background-color: rgba(0, 0, 0, 0.575);
+    display: inline-block;
+    padding: 5px;
+    margin-left: -5px;
+    text-shadow: 1px 1px 2px black;
+}
+#flor {
+    background-image: url(../assets/background001.jpg);
+
+
+
+}
+#papel {
+    background-image: url(../assets/background002.jpg);
+}
+
+
+
+
+footer {
+    background-color: black;
+    padding: 5px;
+    color: white;
+    text-align: center;
+}
+footer a {
+    font-size: 1em;
+}
